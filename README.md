@@ -2,9 +2,9 @@
 
 We present a collection of parallel corpora of 12 sign languages in video format, together with subtitles in the dominant spoken languages of the corresponding countries. The entire collection includes more than 1,300 hours in 4,381 video files, accompanied by 1,3 M subtitles containing 14 M tokens. Most notably, it includes the first consistent parallel corpora for 8 Latin American sign languages, whereas the size of the German Sign Language corpora is ten times the size of the previously available corpora. The collection was created by collecting and processing videos of multiple sign languages from various online sources, mainly broadcast material of news shows, governmental bodies and educational channels. The preparation involved several stages, including data collection, informing the content creators and seeking usage approvals, scraping, and cropping. The paper provides statistics on the collection and an overview of the methods used to collect the data. 
 
-The links to the corpora entries can be found at the "(catalogue)[https://github.com/DFKI-SignLanguage/TUB-Sign-Language-Corpus-Collection/tree/main/catalogue]" folder. 
+The links to the corpora entries can be found at the "[catalogue](https://github.com/DFKI-SignLanguage/TUB-Sign-Language-Corpus-Collection/tree/main/catalogue)" folder. 
 
-The full paper describing the collection can be found (here)[https://www.arxiv.org/pdf/2508.05374]
+The full paper describing the collection can be found [here](https://www.arxiv.org/pdf/2508.05374)
 
 If you use the corpus please cite as follows: 
 
